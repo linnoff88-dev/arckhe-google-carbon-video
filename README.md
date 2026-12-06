@@ -1,4 +1,4 @@
-[![arckhe-google-carbon-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-google-carbon-video/)
+[![arckhe-google-carbon-video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-google-carbon-video/guia/)
 
 # A IA secreta do Google que programa como o Opus 5.5
 
@@ -9,4 +9,4 @@ Vídeo do ARCKHÉ AI (PT, 16:9, 1min18, formato notícia): documentos internos m
 - MP4 e legenda: [release video-v1.0.0](https://github.com/linnoff88-dev/arckhe-google-carbon-video/releases/tag/video-v1.0.0)
 - Decision-1 × Jev × OpenAI Decisions API, lado a lado: https://linnoff88-dev.github.io/arckhe-google-carbon-video/guia/
 
-Cursos abertos e gratuitos: https://linnoff88-dev.github.io/arckhe-google-carbon-video
+Cursos abertos e gratuitos: https://linnoff88-dev.github.io/arckhe-google-carbon-video/guia/
